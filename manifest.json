@@ -1,1 +1,4 @@
-{ "version": 0, "minModVersion": "2.0.1" }
+{
+  "TargetModVersion": "2.0.1",
+  "BundleVersion": 1
+}
